@@ -1,0 +1,144 @@
+{
+    "money": 120,
+    "slots": [
+        {
+            "item": "strawberry",
+            "type": "crop",
+            "count": 2
+        },
+        {
+            "item": "blueberry",
+            "count": 2,
+            "type": "crop"
+        },
+        {
+            "item": "mint",
+            "count": 2,
+            "type": "crop"
+        },
+        {
+            "item": null,
+            "count": 0,
+            "type": null
+        },
+        {
+            "item": null,
+            "count": 0,
+            "type": null
+        },
+        {
+            "item": null,
+            "count": 0,
+            "type": null
+        },
+        {
+            "item": null,
+            "count": 0,
+            "type": null
+        },
+        {
+            "item": null,
+            "count": 0,
+            "type": null
+        },
+        {
+            "item": null,
+            "count": 0,
+            "type": null
+        }
+    ],
+    "quest_stage": 5,
+    "has_golden_carrot": false,
+    "beds": [
+        {
+            "is_locked": false,
+            "planted_item": null,
+            "growth_stage": 0
+        },
+        {
+            "is_locked": false,
+            "planted_item": null,
+            "growth_stage": 0
+        },
+        {
+            "is_locked": false,
+            "planted_item": null,
+            "growth_stage": 0
+        },
+        {
+            "is_locked": false,
+            "planted_item": null,
+            "growth_stage": 0
+        },
+        {
+            "is_locked": true,
+            "planted_item": null,
+            "growth_stage": 0
+        },
+        {
+            "is_locked": true,
+            "planted_item": null,
+            "growth_stage": 0
+        },
+        {
+            "is_locked": true,
+            "planted_item": null,
+            "growth_stage": 0
+        },
+        {
+            "is_locked": true,
+            "planted_item": null,
+            "growth_stage": 0
+        },
+        {
+            "is_locked": true,
+            "planted_item": null,
+            "growth_stage": 0
+        },
+        {
+            "is_locked": true,
+            "planted_item": null,
+            "growth_stage": 0
+        },
+        {
+            "is_locked": true,
+            "planted_item": null,
+            "growth_stage": 0
+        },
+        {
+            "is_locked": true,
+            "planted_item": null,
+            "growth_stage": 0
+        },
+        {
+            "is_locked": true,
+            "planted_item": null,
+            "growth_stage": 0
+        },
+        {
+            "is_locked": true,
+            "planted_item": null,
+            "growth_stage": 0
+        },
+        {
+            "is_locked": true,
+            "planted_item": null,
+            "growth_stage": 0
+        },
+        {
+            "is_locked": true,
+            "planted_item": null,
+            "growth_stage": 0
+        },
+        {
+            "is_locked": true,
+            "planted_item": null,
+            "growth_stage": 0
+        },
+        {
+            "is_locked": true,
+            "planted_item": null,
+            "growth_stage": 0
+        }
+    ]
+}
